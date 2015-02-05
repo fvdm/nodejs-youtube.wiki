@@ -70,18 +70,19 @@ search_youtube ('running cheetah slowmotion', console.log)
 ```
 
 ```js
-{ id: '-VdJBl9eUhk',
-  urlShort: 'http://youtu.be/-VdJBl9eUhk',
-  urlLong: 'http://www.youtube.com/watch?v=-VdJBl9eUhk',
-  published: '2014-05-30T20:57:58.000Z',
-  title: 'Cheetah Running Slow Motion',
-  description: 'A cheetah runs about 70 mph and I tried to capture it on video, but it was too fast! So I decided to slow motion the cheetah running haha.',
+{ id: 'THA_5cqAfCQ',
+  urlShort: 'http://youtu.be/THA_5cqAfCQ',
+  urlLong: 'http://www.youtube.com/watch?v=THA_5cqAfCQ',
+  published: '2012-12-03T15:58:45.000Z',
+  title: 'Cheetahs on the Edge — Director\'s Cut',
+  description: 'Cheetahs are the fastest runners on the planet. Combining the resources of National Geographic and the Cincinnati Zoo, and drawing on the skills of a Hollywo.',
   images: 
-   { default: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/default.jpg' },
-     medium: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/mqdefault.jpg' },
-     high: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/hqdefault.jpg' } },
-  channelTitle: '',
-  channelId: 'UCHzFbDmySR0JcR9iBfqsoxw',
+   { default: { url: 'https://i.ytimg.com/vi/THA_5cqAfCQ/default.jpg' },
+     medium: { url: 'https://i.ytimg.com/vi/THA_5cqAfCQ/mqdefault.jpg' },
+     high: { url: 'https://i.ytimg.com/vi/THA_5cqAfCQ/hqdefault.jpg' } },
+  channelTitle: 'NationalGeographic',
+  channelId: 'UCpVm7bg6pXKo1Pr6k5kxG9A',
   live: 'none',
+  duration: 428,
   definition: 'hd' }
 ```
