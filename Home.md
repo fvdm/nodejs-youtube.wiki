@@ -13,7 +13,7 @@ var google = require ('googleapis');
 google.options ({ auth: 'API KEY' });
 var youtube = google.youtube ('v3');
 
-// Search Youtube
+// Search Youtube -- callback is called on each found item
 function search_youtube (query, callback) {
   youtube.search.list (
     {
@@ -44,7 +44,7 @@ function search_youtube (query, callback) {
         youtube.videos.list (
           {
             part: 'contentDetails',
-            id: video.ref
+            id: video.id
           },
           function (err2, data) {
             if (err2) { return callback (err2); }
@@ -61,4 +61,27 @@ function search_youtube (query, callback) {
     }
   );
 }
+```
+
+#### Output
+
+```js
+search_youtube ('running cheetah slowmotion', console.log)
+```
+
+```js
+{ id: '-VdJBl9eUhk',
+  urlShort: 'http://youtu.be/-VdJBl9eUhk',
+  urlLong: 'http://www.youtube.com/watch?v=-VdJBl9eUhk',
+  published: '2014-05-30T20:57:58.000Z',
+  title: 'Cheetah Running Slow Motion',
+  description: 'A cheetah runs about 70 mph and I tried to capture it on video, but it was too fast! So I decided to slow motion the cheetah running haha.',
+  images: 
+   { default: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/default.jpg' },
+     medium: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/mqdefault.jpg' },
+     high: { url: 'https://i.ytimg.com/vi/-VdJBl9eUhk/hqdefault.jpg' } },
+  channelTitle: '',
+  channelId: 'UCHzFbDmySR0JcR9iBfqsoxw',
+  live: 'none',
+  definition: 'hd' }
 ```
