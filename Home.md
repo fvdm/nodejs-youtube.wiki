@@ -10,7 +10,9 @@ Google API example
 
 ```js
 var google = require ('googleapis');
+
 google.options ({ auth: 'API KEY' });
+
 var youtube = google.youtube ('v3');
 
 // Search Youtube -- callback is called on each found item
@@ -26,7 +28,10 @@ function search_youtube (query, callback) {
       videoEmbeddable: true
     },
     function (err, res) {
-      if (err) { return callback (err); }
+      if (err) {
+        return callback (err);
+      }
+
       res.items.forEach (function (result) {
         var video = {
           id: result.id.videoId,
@@ -47,11 +52,15 @@ function search_youtube (query, callback) {
             id: video.id
           },
           function (err2, data) {
-            if (err2) { return callback (err2); }
+            if (err2) {
+              return callback (err2);
+            }
+
             if (data.items.length >= 1) {
               data.items[0].contentDetails.duration.replace (/PT(\d+)M(\d+)S/, function (t, m, s) {
-                video.duration = (parseInt (m) *60) + parseInt (s);
+                video.duration = (parseInt (m) * 60, 10) + parseInt (s, 10);
               });
+
               video.definition = data.items[0].contentDetails.definition;
               callback (null, video);
             }
