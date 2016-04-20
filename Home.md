@@ -29,7 +29,8 @@ function search_youtube (query, callback) {
 
   youtube.search.list (searchParams, function (err, res) {
     if (err) {
-      return callback (err);
+      callback (err);
+      return;
     }
 
     res.items.forEach (function (result) {
@@ -53,7 +54,8 @@ function search_youtube (query, callback) {
 
       youtube.videos.list (listParams, function (err2, data) {
         if (err2) {
-          return callback (err2);
+          callback (err2);
+          return;
         }
 
         if (data.items.length >= 1) {
