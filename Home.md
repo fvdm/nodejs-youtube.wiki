@@ -47,7 +47,7 @@ function search_youtube (query, callback) {
         live:          result.snippet.liveBroadcastContent || ''
       };
 
-      // When you don't need to parse `duration` and `definition` you can skip the section
+      // When you don't need `duration` and `definition` you can skip the section
       // below to save API credits, but don't forget the `callback (null, video);`
       var listParams = {
         part: 'contentDetails',
