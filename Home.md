@@ -82,8 +82,8 @@ search_youtube ('running cheetah slowmotion', console.log)
 
 ```js
 { id: 'THA_5cqAfCQ',
-  urlShort: 'http://youtu.be/THA_5cqAfCQ',
-  urlLong: 'http://www.youtube.com/watch?v=THA_5cqAfCQ',
+  urlShort: 'https://youtu.be/THA_5cqAfCQ',
+  urlLong: 'https://www.youtube.com/watch?v=THA_5cqAfCQ',
   published: '2012-12-03T15:58:45.000Z',
   title: 'Cheetahs on the Edge — Director\'s Cut',
   description: 'Cheetahs are the fastest runners on the planet. Combining the resources of National Geographic and the Cincinnati Zoo, and drawing on the skills of a Hollywo.',
