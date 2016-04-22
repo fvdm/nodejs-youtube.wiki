@@ -36,8 +36,8 @@ function search_youtube (query, callback) {
     res.items.forEach (function (result) {
       var video = {
         id:            result.id.videoId,
-        urlShort:      'http://youtu.be/' + result.id.videoId,
-        urlLong:       'http://www.youtube.com/watch?v=' + result.id.videoId,
+        urlShort:      'https://youtu.be/' + result.id.videoId,
+        urlLong:       'https://www.youtube.com/watch?v=' + result.id.videoId,
         published:     result.snippet.publishedAt,
         title:         result.snippet.title || '',
         description:   result.snippet.description || '',
