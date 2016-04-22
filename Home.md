@@ -62,7 +62,7 @@ function search_youtube (query, callback) {
 
         if (data.items.length >= 1) {
           data.items[0].contentDetails.duration.replace (/PT(\d+)M(\d+)S/, function (t, m, s) {
-            video.duration = (parseInt (m) * 60, 10) + parseInt (s, 10);
+            video.duration = (parseInt (m, 10) * 60) + parseInt (s, 10);
           });
 
           video.definition = data.items[0].contentDetails.definition;
