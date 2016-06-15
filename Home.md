@@ -60,7 +60,7 @@ function search_youtube (query, callback) {
           return;
         }
 
-        if (data.items.length >= 1) {
+        if (data.items.length) {
           data.items[0].contentDetails.duration.replace (/PT(\d+)M(\d+)S/, function (t, m, s) {
             video.duration = (parseInt (m, 10) * 60) + parseInt (s, 10);
           });
